@@ -1,0 +1,250 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>ETHOS | Elevate Your Style</title>
+    <meta name="description" content="Discover fashion wear, sneakers and everyday essentials at ETHOS Mardan.">
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- Announcement Bar -->
+    <div class="announcement">
+        WELCOME TO ETHOS — ELEVATE YOUR STYLE
+    </div>
+
+    <!-- Navigation -->
+    <header>
+        <nav class="navbar">
+
+            <a href="#home" class="logo">ETHOS<span>.</span></a>
+
+            <div class="nav-links">
+                <a href="#home">Home</a>
+                <a href="#collections">Collections</a>
+                <a href="#products">Products</a>
+                <a href="#about">About</a>
+                <a href="#contact">Contact</a>
+            </div>
+
+            <div class="nav-actions">
+                <a href="#cart" class="cart-link">
+                    Cart (<span id="cart-count">0</span>)
+                </a>
+
+                <a href="#collections" class="shop-btn">
+                    SHOP NOW
+                </a>
+            </div>
+
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- Hero Section -->
+        <section class="hero" id="home">
+
+            <div class="hero-content">
+
+                <p class="subtitle">STYLE THAT DEFINES YOU</p>
+
+                <h1>
+                    ELEVATE<br>
+                    YOUR <span>STYLE.</span>
+                </h1>
+
+                <p class="hero-description">
+                    Discover fashion that speaks for itself.
+                    Explore our latest collection of clothing,
+                    sneakers and everyday essentials.
+                </p>
+
+                <a href="#collections" class="hero-btn">
+                    EXPLORE COLLECTION
+                </a>
+
+            </div>
+
+            <div class="hero-image">
+
+                <div class="hero-overlay">
+                    <span>ETHOS COLLECTION</span>
+                    <h2>BE DIFFERENT.</h2>
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- Collections -->
+        <section class="collections" id="collections">
+
+            <div class="section-heading">
+                <p>EXPLORE ETHOS</p>
+                <h2>OUR COLLECTIONS</h2>
+            </div>
+
+            <div class="category-grid">
+
+                <a href="#products" class="category-card">
+                    <div class="category-image fashion-image"></div>
+                    <h3>FASHION WEAR</h3>
+                    <span>EXPLORE NOW →</span>
+                </a>
+
+                <a href="#products" class="category-card">
+                    <div class="category-image sneaker-image"></div>
+                    <h3>SNEAKERS</h3>
+                    <span>EXPLORE NOW →</span>
+                </a>
+
+                <a href="#products" class="category-card">
+                    <div class="category-image essentials-image"></div>
+                    <h3>ESSENTIALS</h3>
+                    <span>EXPLORE NOW →</span>
+                </a>
+
+            </div>
+
+        </section>
+
+        <!-- Products -->
+        <section class="products" id="products">
+
+            <div class="section-heading">
+                <p>HANDPICKED FOR YOU</p>
+                <h2>FEATURED PRODUCTS</h2>
+            </div>
+
+            <div class="product-grid" id="product-grid">
+                <!-- Products added through JavaScript -->
+            </div>
+
+        </section>
+
+        <!-- Shopping Cart -->
+        <section class="cart-section" id="cart">
+
+            <div class="section-heading">
+                <p>YOUR SHOPPING BAG</p>
+                <h2>YOUR CART</h2>
+            </div>
+
+            <div class="cart-container">
+
+                <div id="cart-items">
+                    <p class="empty-cart">
+                        Your cart is currently empty.
+                    </p>
+                </div>
+
+                <div class="cart-summary">
+
+                    <h3>ORDER SUMMARY</h3>
+
+                    <div class="total-row">
+                        <span>Total</span>
+                        <strong id="cart-total">Rs. 0</strong>
+                    </div>
+
+                    <h3 class="customer-heading">
+                        CUSTOMER DETAILS
+                    </h3>
+
+                    <input
+                        type="text"
+                        id="customer-name"
+                        placeholder="Your Full Name"
+                        autocomplete="name"
+                    >
+
+                    <input
+                        type="tel"
+                        id="customer-phone"
+                        placeholder="Phone Number"
+                        autocomplete="tel"
+                    >
+
+                    <textarea
+                        id="customer-address"
+                        placeholder="Complete Delivery Address"
+                        autocomplete="street-address"
+                    ></textarea>
+
+                    <button
+                        type="button"
+                        class="checkout-btn"
+                        onclick="websiteCheckout()"
+                    >
+                        WEBSITE CHECKOUT
+                    </button>
+
+                    <button
+                        type="button"
+                        class="whatsapp-btn"
+                        onclick="whatsappOrder()"
+                    >
+                        ORDER VIA WHATSAPP
+                    </button>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- About -->
+        <section class="about" id="about">
+
+            <p>OUR IDENTITY</p>
+
+            <h2>
+                NOT JUST FASHION.<br>
+                IT'S YOUR <span>ETHOS.</span>
+            </h2>
+
+            <p class="about-description">
+                We believe style is more than what you wear.
+                It's how you express yourself.
+            </p>
+
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer id="contact">
+
+        <h2>ETHOS<span>.</span></h2>
+
+        <p>ELEVATE YOUR STYLE.</p>
+
+        <p>
+            Walyan Plaza, Near Sky 2 CNG,
+            Nowshera Road, Mardan, Pakistan
+        </p>
+
+        <p>Contact: 0310-3405444</p>
+
+        <p class="copyright">
+            © 2026 ETHOS. All Rights Reserved.
+        </p>
+
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+
+</body>
+</html>
